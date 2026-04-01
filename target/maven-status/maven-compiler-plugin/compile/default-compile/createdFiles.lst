@@ -1,0 +1,17 @@
+com\nour\series\repos\RoleRepository.class
+com\nour\series\security\SecurityController.class
+com\nour\series\service\SeriesServiceImpl.class
+com\nour\series\service\UserServiceImpl.class
+com\nour\series\service\SeriesService.class
+com\nour\series\controller\SeriesController.class
+com\nour\series\entites\Series.class
+com\nour\series\entites\User.class
+com\nour\series\entites\Pays.class
+com\nour\series\entites\Role.class
+com\nour\series\security\SecurityConfig.class
+com\nour\series\repos\UserRepository.class
+com\nour\series\repos\SeriesRepository.class
+com\nour\series\security\MyUserDetailsService.class
+com\nour\series\SeriesApplication.class
+com\nour\series\service\UserService.class
+com\nour\series\repos\PaysRepository.class

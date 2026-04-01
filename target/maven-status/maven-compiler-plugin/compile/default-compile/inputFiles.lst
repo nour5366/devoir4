@@ -1,0 +1,17 @@
+C:\gestion des Series\series\src\main\java\com\nour\series\controller\SeriesController.java
+C:\gestion des Series\series\src\main\java\com\nour\series\entites\Pays.java
+C:\gestion des Series\series\src\main\java\com\nour\series\entites\Role.java
+C:\gestion des Series\series\src\main\java\com\nour\series\entites\Series.java
+C:\gestion des Series\series\src\main\java\com\nour\series\entites\User.java
+C:\gestion des Series\series\src\main\java\com\nour\series\repos\PaysRepository.java
+C:\gestion des Series\series\src\main\java\com\nour\series\repos\RoleRepository.java
+C:\gestion des Series\series\src\main\java\com\nour\series\repos\SeriesRepository.java
+C:\gestion des Series\series\src\main\java\com\nour\series\repos\UserRepository.java
+C:\gestion des Series\series\src\main\java\com\nour\series\security\MyUserDetailsService.java
+C:\gestion des Series\series\src\main\java\com\nour\series\security\SecurityConfig.java
+C:\gestion des Series\series\src\main\java\com\nour\series\security\SecurityController.java
+C:\gestion des Series\series\src\main\java\com\nour\series\SeriesApplication.java
+C:\gestion des Series\series\src\main\java\com\nour\series\service\SeriesService.java
+C:\gestion des Series\series\src\main\java\com\nour\series\service\SeriesServiceImpl.java
+C:\gestion des Series\series\src\main\java\com\nour\series\service\UserService.java
+C:\gestion des Series\series\src\main\java\com\nour\series\service\UserServiceImpl.java
